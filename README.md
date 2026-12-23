@@ -57,7 +57,7 @@ Un sistema web que sigue cada pedido hasta su despacho, con seis roles de usuari
 
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
-| **[Gestión de Productos e Inventario](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario-app)** | Registra, consulta, edita y elimina productos. Tiene su propia [API en Spring Boot](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario) | Angular, TypeScript, Spring Boot, MySQL |
+| **[Gestión de Productos e Inventario](https://github.com/1193090526alexander/Inventario-Java-SpringBoot.git)** | Registra, consulta, edita y elimina productos. Tiene su propia [API en Spring Boot](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario) | Angular, TypeScript, Spring Boot, MySQL |
 | **[Zona Fit: Clientes y Membresías](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring)** | Administra los clientes de un gimnasio, en versión web y de escritorio | Spring Boot, PrimeFaces, Swing, MySQL |
 | **[Gestor de Tareas de Escritorio](https://github.com/1193090526alexander/Java2025/tree/main/Java/tareas)** | Organiza tareas con su responsable y su estado | JavaFX, Spring Boot, MySQL |
 | **[CropScan: Análisis de Suelos y Cultivos](https://github.com/1193090526alexander/IngenieriaDeSotwareII)** | Proyecto universitario en equipo para comparar la fertilidad del suelo con lo que se va a sembrar | Java, Spring Boot, MySQL |
