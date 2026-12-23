@@ -24,9 +24,9 @@ Un sistema web que sigue cada pedido hasta su despacho, con seis roles de usuari
 | Arquitectura | Dónde la he aplicado |
 |---|---|
 | **Enfoque hexagonal** | En el Sistema de Gestión de Inventario, Producción y Calidad: los casos de uso son los puertos de entrada y el dominio tiene sus propias clases |
-| **Por capas, multimódulo** | En [CropScan: Análisis de Suelos y Cultivos](https://github.com/1193090526alexander/IngenieriaDeSotwareII): API, servicio, repositorio, entidades y DTO en módulos Maven separados |
+| **Por capas, multimódulo** | En [CropScan: Análisis de Suelos y Cultivos](https://github.com/DevHelmer21/IngenieriaDeSotwareII): API, servicio, repositorio, entidades y DTO en módulos Maven separados |
 | **Cliente-servidor con API REST** | En los dos sistemas de inventario: Angular y React conectados a una API en Spring Boot |
-| **MVC** | En [Zona Fit: Clientes y Membresías](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring), con PrimeFaces y Spring Boot |
+| **MVC** | En [Zona Fit: Clientes y Membresías](https://github.com/DevHelmer21/Java2025/tree/main/Java/zonaFitSpring), con PrimeFaces y Spring Boot |
 | **Low code** | Power Apps en la interfaz, SharePoint en los datos y Power Automate en los flujos |
 
 **Patrones:** Repository, DTO, Mapper y Facade.
@@ -57,10 +57,10 @@ Un sistema web que sigue cada pedido hasta su despacho, con seis roles de usuari
 
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
-| **[Gestión de Productos e Inventario](https://github.com/1193090526alexander/Inventario-Java-SpringBoot.git)** | Registra, consulta, edita y elimina productos. Tiene su propia [API en Spring Boot](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario) | Angular, TypeScript, Spring Boot, MySQL |
-| **[Zona Fit: Clientes y Membresías](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring)** | Administra los clientes de un gimnasio, en versión web y de escritorio | Spring Boot, PrimeFaces, Swing, MySQL |
-| **[Gestor de Tareas de Escritorio](https://github.com/1193090526alexander/Java2025/tree/main/Java/tareas)** | Organiza tareas con su responsable y su estado | JavaFX, Spring Boot, MySQL |
-| **[CropScan: Análisis de Suelos y Cultivos](https://github.com/1193090526alexander/IngenieriaDeSotwareII)** | Proyecto universitario en equipo para comparar la fertilidad del suelo con lo que se va a sembrar | Java, Spring Boot, MySQL |
+| **[Gestión de Productos e Inventario](https://github.com/DevHelmer21/Inventario-Java-SpringBoot.git)** | Registra, consulta, edita y elimina productos. Tiene su propia [API en Spring Boot](https://github.com/DevHelmer21/Java2025/tree/main/Java/inventario) | Angular, TypeScript, Spring Boot, MySQL |
+| **[Zona Fit: Clientes y Membresías](https://github.com/DevHelmer21/Java2025/tree/main/Java/zonaFitSpring)** | Administra los clientes de un gimnasio, en versión web y de escritorio | Spring Boot, PrimeFaces, Swing, MySQL |
+| **[Gestor de Tareas de Escritorio](https://github.com/DevHelmer21/Java2025/tree/main/Java/tareas)** | Organiza tareas con su responsable y su estado | JavaFX, Spring Boot, MySQL |
+| **[CropScan: Análisis de Suelos y Cultivos](https://github.com/DevHelmer21/IngenieriaDeSotwareII)** | Proyecto universitario en equipo para comparar la fertilidad del suelo con lo que se va a sembrar | Java, Spring Boot, MySQL |
 
 ## Experiencia
 
