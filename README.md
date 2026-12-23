@@ -2,29 +2,31 @@
 
 Desarrollo soluciones para inventario, producción, calidad y logística. Trabajo con **Java, Spring Boot, Angular y React**, con **Microsoft Power Platform** y con **inteligencia artificial (Claude Code)** para desarrollar y depurar software.
 
-**[Escríbeme](mailto:alexander.patino2107@gmail.com)** · **[Mira mis proyectos](#más-código-para-explorar)** · Rionegro, Colombia
+**[Escríbeme](mailto:alexander.patino2107@gmail.com)** · **[Mira mis proyectos](#más-proyectos)** · Rionegro, Colombia
 
 ## Lo que estoy construyendo
 
-**Un sistema web que sigue cada pedido hasta su despacho.**
+### Sistema de Gestión de Inventario, Producción y Calidad
+
+Un sistema web que sigue cada pedido hasta su despacho, con seis roles de usuario.
 
 <img src="assets/flujo.svg" width="100%" alt="Flujo del sistema: pedido, producción, calidad, inventario y despacho. Si calidad rechaza un lote, se produce de nuevo.">
 
 | Parte | Cómo está hecha |
 |---|---|
-| **API** | Java y Spring Boot, con enfoque hexagonal y módulos Maven |
+| **API** | Más de 60 endpoints en Java y Spring Boot, con enfoque hexagonal y módulos Maven |
 | **Interfaz** | React, TypeScript y Vite |
-| **Datos** | MySQL, con migraciones en Flyway |
+| **Datos** | 27 entidades en MySQL, con migraciones en Flyway |
 | **Seguridad** | Keycloak, acceso por roles y secretos en Azure Key Vault |
 
 ## Arquitecturas que he trabajado
 
 | Arquitectura | Dónde la he aplicado |
 |---|---|
-| **Enfoque hexagonal** | En el sistema web de inventario: los casos de uso son los puertos de entrada y el dominio tiene sus propias clases |
-| **Por capas, multimódulo** | En [CropScan](https://github.com/1193090526alexander/IngenieriaDeSotwareII): API, servicio, repositorio, entidades y DTO en módulos Maven separados |
-| **Cliente-servidor con API REST** | Interfaces en Angular y React conectadas a API en Spring Boot |
-| **MVC** | En [Zona Fit](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring), con PrimeFaces y Spring Boot |
+| **Enfoque hexagonal** | En el Sistema de Gestión de Inventario, Producción y Calidad: los casos de uso son los puertos de entrada y el dominio tiene sus propias clases |
+| **Por capas, multimódulo** | En [CropScan: Análisis de Suelos y Cultivos](https://github.com/1193090526alexander/IngenieriaDeSotwareII): API, servicio, repositorio, entidades y DTO en módulos Maven separados |
+| **Cliente-servidor con API REST** | En los dos sistemas de inventario: Angular y React conectados a una API en Spring Boot |
+| **MVC** | En [Zona Fit: Clientes y Membresías](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring), con PrimeFaces y Spring Boot |
 | **Low code** | Power Apps en la interfaz, SharePoint en los datos y Power Automate en los flujos |
 
 **Patrones:** Repository, DTO, Mapper y Facade.
@@ -51,14 +53,14 @@ Desarrollo soluciones para inventario, producción, calidad y logística. Trabaj
 
 ![Keycloak](https://img.shields.io/badge/Keycloak-12304a?style=for-the-badge&logo=keycloak&logoColor=f2a93b) ![OAuth 2.0](https://img.shields.io/badge/OAuth%202.0-12304a?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-12304a?style=for-the-badge&logo=docker&logoColor=f2a93b) ![Azure Key Vault](https://img.shields.io/badge/Azure%20Key%20Vault-12304a?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude%20Code-12304a?style=for-the-badge&logo=claude&logoColor=f2a93b) ![Git](https://img.shields.io/badge/Git-12304a?style=for-the-badge&logo=git&logoColor=f2a93b) ![GitHub](https://img.shields.io/badge/GitHub-12304a?style=for-the-badge&logo=github&logoColor=f2a93b)
 
-## Más código para explorar
+## Más proyectos
 
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
-| **[Inventario con Angular](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario-app)** | Interfaz web, con su [API en Spring Boot](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario) | Angular, TypeScript, Spring Boot, MySQL |
-| **[Zona Fit](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring)** | Aplicación de práctica, web y de escritorio | Spring Boot, PrimeFaces, Swing, MySQL |
-| **[Tareas](https://github.com/1193090526alexander/Java2025/tree/main/Java/tareas)** | Aplicación de escritorio para gestionar tareas | JavaFX, Spring Boot, MySQL |
-| **[CropScan](https://github.com/1193090526alexander/IngenieriaDeSotwareII)** | Proyecto universitario de Ingeniería de Software II | Java, Spring Boot, MySQL |
+| **[Gestión de Productos e Inventario](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario-app)** | Registra, consulta, edita y elimina productos. Tiene su propia [API en Spring Boot](https://github.com/1193090526alexander/Java2025/tree/main/Java/inventario) | Angular, TypeScript, Spring Boot, MySQL |
+| **[Zona Fit: Clientes y Membresías](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring)** | Administra los clientes de un gimnasio, en versión web y de escritorio | Spring Boot, PrimeFaces, Swing, MySQL |
+| **[Gestor de Tareas de Escritorio](https://github.com/1193090526alexander/Java2025/tree/main/Java/tareas)** | Organiza tareas con su responsable y su estado | JavaFX, Spring Boot, MySQL |
+| **[CropScan: Análisis de Suelos y Cultivos](https://github.com/1193090526alexander/IngenieriaDeSotwareII)** | Proyecto universitario en equipo para comparar la fertilidad del suelo con lo que se va a sembrar | Java, Spring Boot, MySQL |
 
 ## Experiencia
 
