@@ -12,10 +12,22 @@ Desarrollo soluciones para inventario, producción, calidad y logística. Trabaj
 
 | Parte | Cómo está hecha |
 |---|---|
-| **API** | Java y Spring Boot, con arquitectura hexagonal y módulos Maven |
+| **API** | Java y Spring Boot, con enfoque hexagonal y módulos Maven |
 | **Interfaz** | React, TypeScript y Vite |
 | **Datos** | MySQL, con migraciones en Flyway |
 | **Seguridad** | Keycloak, acceso por roles y secretos en Azure Key Vault |
+
+## Arquitecturas que he trabajado
+
+| Arquitectura | Dónde la he aplicado |
+|---|---|
+| **Enfoque hexagonal** | En el sistema web de inventario: los casos de uso son los puertos de entrada y el dominio tiene sus propias clases |
+| **Por capas, multimódulo** | En [CropScan](https://github.com/1193090526alexander/IngenieriaDeSotwareII): API, servicio, repositorio, entidades y DTO en módulos Maven separados |
+| **Cliente-servidor con API REST** | Interfaces en Angular y React conectadas a API en Spring Boot |
+| **MVC** | En [Zona Fit](https://github.com/1193090526alexander/Java2025/tree/main/Java/zonaFitSpring), con PrimeFaces y Spring Boot |
+| **Low code** | Power Apps en la interfaz, SharePoint en los datos y Power Automate en los flujos |
+
+**Patrones:** Repository, DTO, Mapper y Facade.
 
 ## Tecnologías
 
